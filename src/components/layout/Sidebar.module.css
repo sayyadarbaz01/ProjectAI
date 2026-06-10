@@ -1,0 +1,125 @@
+.root {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  min-height: 68px;
+}
+.logoCollapsed {
+  padding: 18px 0;
+  justify-content: center;
+}
+.logoExpanded {
+  padding: 18px 20px;
+  justify-content: flex-start;
+}
+.logoIcon {
+  width: 36px;
+  height: 36px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: linear-gradient(135deg,#6366F1,#8B5CF6);
+  box-shadow: 0 4px 14px rgba(99,102,241,0.4);
+}
+.logoText {
+  display: flex;
+  flex-direction: column;
+}
+.title {
+  font-weight: 800;
+  font-size: 17px;
+  line-height: 1;
+}
+.subtitle {
+  font-size: 10px;
+  font-weight: 600;
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: 0.08em;
+}
+.navWrapper {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 8px 0;
+}
+.sectionLabel {
+  padding: 0 1rem;
+  padding-top: 0.5rem;
+  padding-bottom: 0.25rem;
+  font-size: 9.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-family: 'JetBrains Mono', monospace;
+}
+.dividerSmall {
+  margin: 0.75rem 0;
+}
+.menuItem {
+  margin-bottom: 0.2rem;
+}
+.menuButton {
+  border-radius: 16px;
+  transition: all 0.15s ease;
+}
+.menuIcon {
+  min-width: 34px;
+}
+.footer {
+  padding: 1rem;
+}
+.userCard {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 16px;
+  margin-bottom: 1rem;
+}
+.userAvatar {
+  width: 32px;
+  height: 32px;
+  font-size: 12px;
+  font-weight: 700;
+}
+.userMeta {
+  flex: 1;
+  min-width: 0;
+}
+.userName {
+  font-size: 12.5px;
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.userRole {
+  font-size: 10.5px;
+  font-family: 'JetBrains Mono', monospace;
+}
+.logoutButton {
+  margin-inline: auto;
+  display: flex;
+}
+.toggleButton {
+  position: absolute;
+  right: -14px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.2s ease;
+}

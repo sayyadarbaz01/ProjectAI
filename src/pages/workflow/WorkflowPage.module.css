@@ -1,0 +1,283 @@
+.root {
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.headerInfo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.titleIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #6366F1, #8B5CF6);
+}
+
+.iconWhite {
+  color: #fff;
+  font-size: 24px;
+}
+
+.titleGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.pageTitle {
+  margin: 0;
+  font-weight: 800;
+  font-family: 'Fraunces', serif;
+}
+
+.pageSubtitle {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.statsGrid {
+  margin-bottom: 24px;
+}
+
+.pipelineCard {
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.pipelineTitle {
+  font-weight: 700;
+  font-size: 15px;
+  margin-bottom: 8px;
+}
+
+.pipelineText {
+  font-size: 12px;
+  color: var(--text-secondary);
+  margin-bottom: 20px;
+}
+
+.statusSteps {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.statusStep {
+  flex: 0 0 auto;
+  text-align: center;
+  padding: 16px;
+  border-radius: 20px;
+  min-width: 140px;
+  background: rgba(245, 245, 255, 0.9);
+  border: 2px solid rgba(99, 102, 241, 0.18);
+}
+
+.statusCount {
+  font-size: 26px;
+  font-weight: 800;
+  margin: 0;
+}
+
+.statusLabel {
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.statusBar {
+  margin-top: 12px;
+  height: 4px;
+  border-radius: 8px;
+  background: rgba(233, 236, 246, 1);
+}
+
+.statusFill {
+  height: 100%;
+  border-radius: 8px;
+  transition: width 1s ease;
+}
+
+.arrowIcon {
+  font-size: 22px;
+  color: var(--text-disabled);
+  flex-shrink: 0;
+}
+
+.workflowGrid {
+  display: grid;
+  gap: 20px;
+}
+
+@media (min-width: 900px) {
+  .workflowGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.workflowCard {
+  padding: 24px;
+  transition: all 0.25s ease;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 16px;
+}
+
+.workflowCard:hover {
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+.inactiveCard {
+  opacity: 0.92;
+}
+
+.workflowCardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 16px;
+}
+
+.workflowCardHeaderLeft {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.workflowCardIcon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.workflowCardTitle {
+  margin: 0;
+  font-weight: 700;
+  font-size: 14px;
+}
+
+.workflowChip {
+  margin-top: 4px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 10px;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+}
+
+.workflowDesc {
+  margin: 0 0 16px;
+  font-size: 12.5px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.workflowProgress {
+  margin-bottom: 24px;
+}
+
+.workflowProgressRow {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.workflowProgressBar {
+  height: 5px;
+  border-radius: 12px;
+  background: rgba(229, 231, 235, 1);
+}
+
+.progressBarFill {
+  height: 100%;
+  border-radius: 12px;
+}
+
+.workflowFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.workflowFooterLeft {
+  display: flex;
+  gap: 16px;
+}
+
+.workflowFooterBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.workflowFooterLabel {
+  font-size: 11px;
+  color: var(--text-disabled);
+  text-transform: uppercase;
+  font-family: 'JetBrains Mono', monospace;
+}
+
+.workflowFooterValue {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.workflowFooterRight {
+  text-align: right;
+}
+
+.colorBlue {
+  border-color: rgba(99, 102, 241, 0.18);
+  background: rgba(99, 102, 241, 0.08);
+}
+
+.colorGreen {
+  border-color: rgba(16, 185, 129, 0.18);
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.colorTeal {
+  border-color: rgba(6, 182, 212, 0.18);
+  background: rgba(6, 182, 212, 0.08);
+}
+
+.colorAmber {
+  border-color: rgba(245, 158, 11, 0.18);
+  background: rgba(245, 158, 11, 0.08);
+}
+
+.colorPurple {
+  border-color: rgba(139, 92, 246, 0.18);
+  background: rgba(139, 92, 246, 0.08);
+}
+
+.chipRunning {
+  background: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+}
+
+.chipPaused {
+  background: rgba(148, 163, 184, 0.1);
+  color: #94A3B8;
+}

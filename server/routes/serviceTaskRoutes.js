@@ -1,0 +1,10 @@
+const express = require('express');
+const router = express.Router();
+const controller = require('../controllers/serviceTaskController');
+const { protect } = require('../middleware/authMiddleware');
+router.use(protect);
+router.get('/', controller.getServiceTasks);
+router.post('/', controller.createServiceTask);
+router.put('/:id', controller.updateServiceTask);
+router.delete('/:id', controller.deleteServiceTask);
+module.exports = router;

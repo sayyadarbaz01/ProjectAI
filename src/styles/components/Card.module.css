@@ -1,0 +1,42 @@
+/* Card Component Styles */
+
+.card {
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.card--elevated {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.card--elevated.dark {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+.card--outlined {
+  border: 1px solid #E5E7EB;
+  box-shadow: none;
+}
+
+.card--outlined.dark {
+  border-color: #374151;
+}
+
+.card--filled {
+  background: #F9FAFB;
+  border: none;
+}
+
+.card--filled.dark {
+  background: #111827;
+}
+
+.card--hoverable:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card--hoverable.dark:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}

@@ -1,0 +1,96 @@
+/* StatCard Component Styles */
+
+.statCard {
+  border-radius: 12px;
+  padding: 20px;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.statCard__content {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.statCard__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.statCard__icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.statCard__trend {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.statCard__trend--positive {
+  background-color: rgba(16, 185, 129, 0.1);
+  color: #10B981;
+}
+
+.statCard__trend--negative {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #EF4444;
+}
+
+.statCard__value {
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1;
+  font-family: 'Outfit', sans-serif;
+  margin-bottom: 4px;
+}
+
+.statCard__title {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.statCard__subtitle {
+  font-size: 12px;
+  color: #94A3B8;
+}
+
+.statCard__label {
+  font-size: 11px;
+  color: #CBD5E1;
+  margin-top: 4px;
+}
+
+.statCard--hoverable:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.statCard--hoverable.dark:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* Skeleton loading state */
+.statCard--loading {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}

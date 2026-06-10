@@ -1,0 +1,95 @@
+.appBar {
+  backdrop-filter: blur(12px);
+}
+.toolbar {
+  gap: 1.5rem;
+  padding-inline: 1.5rem;
+}
+.searchBlock {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  border-radius: 16px;
+  padding: 0.5rem 1.5rem;
+  flex: 1;
+  max-width: 360px;
+  margin-inline: 1rem;
+  transition: border 0.2s ease;
+}
+.searchInput {
+  font-size: 13.5px;
+  flex: 1;
+}
+.shortcutChip {
+  font-size: 10px;
+  height: 20px;
+  border-radius: 12px;
+}
+.actionGroup {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  cursor: pointer;
+  padding: 0.5rem 1rem;
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+.menuHeader {
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.menuItem {
+  gap: 1.5rem;
+  font-size: 13px;
+  padding-block: 1.25rem;
+}
+.menuActions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1rem;
+}
+.notifList {
+  overflow-y: auto;
+  max-height: 400px;
+}
+.notifItem {
+  padding: 1rem 1rem;
+  cursor: pointer;
+  display: flex;
+  gap: 1.5rem;
+  border-bottom: 1px solid transparent;
+  transition: background 0.2s ease;
+}
+.notifDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+.notifContent {
+  flex: 1;
+  min-width: 0;
+}
+.notifTitle {
+  font-size: 13px;
+  font-weight: 600;
+}
+.notifText {
+  font-size: 12px;
+  margin-top: 0.25rem;
+  line-height: 1.4;
+}
+.notifTime {
+  font-size: 11px;
+  margin-top: 0.5rem;
+}

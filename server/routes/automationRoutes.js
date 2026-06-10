@@ -1,0 +1,12 @@
+const express = require('express');
+const router = express.Router();
+const controller = require('../controllers/automationController');
+const { protect } = require('../middleware/authMiddleware');
+router.use(protect);
+router.get('/overview', controller.getOverview);
+router.post('/run-now', controller.runNow);
+router.post('/generate-compliance', controller.generateCompliance);
+router.post('/rules', controller.createRule);
+router.put('/rules/:id', controller.updateRule);
+router.delete('/rules/:id', controller.deleteRule);
+module.exports = router;
